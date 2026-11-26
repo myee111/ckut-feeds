@@ -5,7 +5,7 @@
 <link>https://ckut.ca/playlists/OH</link>
 <description>Audio archives of Off The Hook on CKUT 90.3 FM, Montreal. Every Thursday, midnight-2am (America/Toronto). MP3s are served by ckut.ca.</description>
 <language>en-ca</language>
-<lastBuildDate>Thu, 19 Nov 2026 00:00:00 -0500</lastBuildDate>
+<lastBuildDate>Thu, 26 Nov 2026 00:00:00 -0500</lastBuildDate>
 <ttl>60</ttl>
 <generator>ckut-feeds scrape.py</generator>
 <atom:link href="https://myee111.github.io/ckut-feeds/podcast-oh.xml" rel="self" type="application/rss+xml"/>
@@ -15,6 +15,16 @@
 <itunes:summary>Audio archives of Off The Hook on CKUT 90.3 FM, Montreal. Every Thursday, midnight-2am (America/Toronto). MP3s are served by ckut.ca.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="Music"/>
+<item>
+<title>Off The Hook — November 26, 2026</title>
+<link>https://ckut.ca/playlists/shows/32405</link>
+<guid isPermaLink="false">ckut:oh:archive:32341</guid>
+<pubDate>Thu, 26 Nov 2026 00:00:00 -0500</pubDate>
+<description><![CDATA[<p><a href="https://ckut.ca/playlists/shows/32405">Playlist on ckut.ca</a></p><ol><li><strong>Ghostface Killah</strong> — Winter Warz (Feat. Raekwon, Cappadonna, U God, and Masta Killa) <em>(1996)</em></li><li><strong>80Rock &amp; Mori$$ Regal</strong> — 22 Minutes</li><li><strong>Bruiser Wolf &amp; Conductor Williams</strong> — The Score (Feat. Marv One)</li><li><strong>2Pac</strong> — High 'Til I Die</li><li><strong>Romeo Don't Die</strong> — OJ (Prod. by Chanks)</li><li><strong>Stove God Cooks</strong> — JIM BOHEIM</li><li><strong>Action Bronson</strong> — Get Off My P.P.</li><li><strong>NARCY</strong> — Unc</li><li><strong>Monk.E, SeinsSucrer</strong> — Comme un style de danse (Feat. Suspek-T)</li><li><strong>PRhyme</strong> — Wishin' (Feat. Common)</li><li><strong>Sha Hef &amp; Nicholas Craven</strong> — Hell's Kitchen</li><li><strong>TokyoSensei &amp; Shogo</strong> — Spread Love</li><li><strong>Common &amp; Pete Rock</strong> — Fortunate</li><li><strong>DShade</strong> — So OG (Feat. Velvet Trench Vibes)</li><li><strong>Method Man</strong> — Meth vs. Chef (Feat. Raekwon)</li><li><strong>Gangstarr</strong> — Take It Personal (Prod. by Guru &amp; DJ Premier)</li><li><strong>MF DOOM</strong> — One Beer</li><li><strong>Jurassic 5</strong> — Lesson 6</li></ol>]]></description>
+<itunes:image href="https://myee111.github.io/ckut-feeds/artwork.jpg"/>
+<enclosure url="https://ckut.ca/listen.php?show=32405d&amp;archive=32341" length="117121152" type="audio/mpeg"/>
+<itunes:duration>7200</itunes:duration>
+</item>
 <item>
 <title>Off The Hook — November 19, 2026</title>
 <link>https://ckut.ca/playlists/shows/32299</link>
@@ -403,16 +413,6 @@
 <description><![CDATA[<p><a href="https://ckut.ca/playlists/shows/28398">Playlist on ckut.ca</a></p><ol><li><strong>RZA</strong> — Wu Wear (Feat. Method Man &amp; Cappadonna)</li><li><strong>Existence</strong> — Purple Dinosaur (Prod. by Wiser Times) <em>(2026)</em></li><li><strong>Manast LL' &amp; 80Rock</strong> — Money &amp; Power <em>(2026)</em></li><li><strong>Albert Dalton, Cat Café</strong> — Dusty Rhodes (Feat. New Villain)</li><li><strong>S Burn &amp; Saint Kay</strong> — Do I Like It (Feat. Young Rose &amp; Ntwali)</li><li><strong>JRed The Doctor</strong> — 500 Bags (Feat. Just McFly) (Prod. by Saint Kay)</li><li><strong>De La Soul</strong> — I Can't Call It</li><li><strong>Larry June, Curren$y &amp; The Alchemist</strong> — Everything Allocated</li><li><strong>TRAPMAT SAVIOR, Nicholas Craven</strong> — Brunch</li><li><strong>CrimeApple</strong> — Green Room</li><li><strong>Wu-Tang Clan</strong> — Tearz</li><li><strong>Ghostface Killah</strong> — Assassination Day (Feat. RZA, Raekwon, Inspectah Deck, and Masta Killa)</li><li><strong>Wu-Tang Clan</strong> — Careful (Click, Click)</li><li><strong>GZA</strong> — Killah Hills 10304</li><li><strong>Raekwon</strong> — Rainy Dayz (Feat. Ghostface Killah &amp; Blue Raspberry)</li><li><strong>Method Man</strong> — Release Yo' Delf (Feat. Blue Raspberry)</li><li><strong>Inspectah Deck, Streetlife &amp; U-God</strong> — Semi-Automatic: Full Rap Metal Jacket</li><li><strong>Ghostface Killah</strong> — After The Smoke Is Clear (Feat. The Delfonics, Raekwon, and RZA)</li><li><strong>Wu-Tang Clan</strong> — Shame On a Nigga (Feat. Raekwon, Ol' Dirty Bastard &amp; Method Man)</li></ol>]]></description>
 <itunes:image href="https://myee111.github.io/ckut-feeds/artwork.jpg"/>
 <enclosure url="https://ckut.ca/listen.php?show=28398d&amp;archive=28343" length="117121152" type="audio/mpeg"/>
-<itunes:duration>7200</itunes:duration>
-</item>
-<item>
-<title>Off The Hook — February 19, 2026</title>
-<link>https://ckut.ca/playlists/OH</link>
-<guid isPermaLink="false">ckut:oh:archive:28240</guid>
-<pubDate>Thu, 19 Feb 2026 00:00:00 -0500</pubDate>
-<description><![CDATA[<p><a href="https://ckut.ca/playlists/OH">Playlist on ckut.ca</a></p><p><em>No tracklist was published for this episode.</em></p>]]></description>
-<itunes:image href="https://myee111.github.io/ckut-feeds/artwork.jpg"/>
-<enclosure url="https://ckut.ca/listen.php?show=28296d&amp;archive=28240" length="117121152" type="audio/mpeg"/>
 <itunes:duration>7200</itunes:duration>
 </item>
 </channel>
