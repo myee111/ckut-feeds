@@ -5,7 +5,7 @@
 <link>https://ckut.ca/playlists/OH</link>
 <description>Audio archives of Off The Hook on CKUT 90.3 FM, Montreal. Every Thursday, midnight-2am (America/Toronto). MP3s are served by ckut.ca.</description>
 <language>en-ca</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:00:00 -0500</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:00:00 -0500</lastBuildDate>
 <ttl>60</ttl>
 <generator>ckut-feeds scrape.py</generator>
 <atom:link href="https://myee111.github.io/ckut-feeds/podcast-oh.xml" rel="self" type="application/rss+xml"/>
@@ -15,6 +15,16 @@
 <itunes:summary>Audio archives of Off The Hook on CKUT 90.3 FM, Montreal. Every Thursday, midnight-2am (America/Toronto). MP3s are served by ckut.ca.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="Music"/>
+<item>
+<title>Off The Hook — December 10, 2026</title>
+<link>https://ckut.ca/playlists/shows/32607</link>
+<guid isPermaLink="false">ckut:oh:archive:32546</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 -0500</pubDate>
+<description><![CDATA[<p><a href="https://ckut.ca/playlists/shows/32607">Playlist on ckut.ca</a></p><ol><li><strong>EPMD</strong> — Da Joint</li><li><strong>NARCY</strong> — Die 4 The Culture (Prod. by Buddha Blaze)</li><li><strong>Existence</strong> — A Letter to (Feat. Johnny Griffin)</li><li><strong>Crucial Conflict</strong> — Hay</li><li><strong>Roc Marciano &amp; Q-Tip</strong> — TAXIDERMY</li><li><strong>Prosperito, SeinsSucrer &amp; Mike Shabb</strong> — MTL's Finest</li><li><strong>80Rock &amp; Mike Shabb</strong> — Don't Talk</li><li><strong>RVLR Magz &amp; Nicholas Craven</strong> — Ghostbuster</li><li><strong>Stove God Cooks &amp; Roc Marciano</strong> — Bread of Life</li><li><strong>Hi-Tek</strong> — The Sun God (Feat. Common and Vinia Mojica)</li><li><strong>JRed The Doctor &amp; Just McFly</strong> — State Farm (Feat. Jimmie D) (Prod. by Saint Kay)</li><li><strong>Rvlr Magz</strong> — Can I Live</li><li><strong>Eminem</strong> — Role Model</li><li><strong>Lord Finesse &amp; DJ Mike Smooth</strong> — Funky Technician</li><li><strong>Gang Starr</strong> — Code of the Streets</li></ol>]]></description>
+<itunes:image href="https://myee111.github.io/ckut-feeds/artwork.jpg"/>
+<enclosure url="https://ckut.ca/listen.php?show=32607d&amp;archive=32546" length="117121152" type="audio/mpeg"/>
+<itunes:duration>7200</itunes:duration>
+</item>
 <item>
 <title>Off The Hook — December 3, 2026</title>
 <link>https://ckut.ca/playlists/shows/32508</link>
@@ -403,16 +413,6 @@
 <description><![CDATA[<p><a href="https://ckut.ca/playlists/shows/28602">Playlist on ckut.ca</a></p><p><em>No tracklist published yet.</em></p>]]></description>
 <itunes:image href="https://myee111.github.io/ckut-feeds/artwork.jpg"/>
 <enclosure url="https://ckut.ca/listen.php?show=28602d&amp;archive=28549" length="117121152" type="audio/mpeg"/>
-<itunes:duration>7200</itunes:duration>
-</item>
-<item>
-<title>Off The Hook — March 5, 2026</title>
-<link>https://ckut.ca/playlists/shows/28499</link>
-<guid isPermaLink="false">ckut:oh:archive:28446</guid>
-<pubDate>Thu, 05 Mar 2026 00:00:00 -0500</pubDate>
-<description><![CDATA[<p><a href="https://ckut.ca/playlists/shows/28499">Playlist on ckut.ca</a></p><ol><li><strong>Albert Dalton &amp; Buddha Blaze</strong> — Community 4 Sale <em>(2026)</em></li><li><strong>Masta Ace</strong> — Beautiful</li><li><strong>A Tribe Called Quest</strong> — Conrad Tokyo (Feat. Kendrick Lamar)</li><li><strong>RVLR MAGZ</strong> — Cook n Chef (Feat. Mori$$ Regal) (Prod. by Pro-V)</li><li><strong>Manast LL' &amp; 80Rock</strong> — Money &amp; Power <em>(2026)</em></li><li><strong>Borden &amp; 80Rock</strong> — Steak Knives</li><li><strong>Narcy &amp; Buddha Blaze</strong> — Takes A Village</li><li><strong>TokyoSensei</strong> — Tattoos</li><li><strong>DJ Buddha Blaze</strong> — Benny The Butcher Mix!!!</li></ol>]]></description>
-<itunes:image href="https://myee111.github.io/ckut-feeds/artwork.jpg"/>
-<enclosure url="https://ckut.ca/listen.php?show=28499d&amp;archive=28446" length="117121152" type="audio/mpeg"/>
 <itunes:duration>7200</itunes:duration>
 </item>
 </channel>
