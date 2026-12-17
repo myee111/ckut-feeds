@@ -5,7 +5,7 @@
 <link>https://ckut.ca/playlists/OH</link>
 <description>Audio archives of Off The Hook on CKUT 90.3 FM, Montreal. Every Thursday, midnight-2am (America/Toronto). MP3s are served by ckut.ca.</description>
 <language>en-ca</language>
-<lastBuildDate>Thu, 10 Dec 2026 00:00:00 -0500</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:00:00 -0500</lastBuildDate>
 <ttl>60</ttl>
 <generator>ckut-feeds scrape.py</generator>
 <atom:link href="https://myee111.github.io/ckut-feeds/podcast-oh.xml" rel="self" type="application/rss+xml"/>
@@ -15,6 +15,16 @@
 <itunes:summary>Audio archives of Off The Hook on CKUT 90.3 FM, Montreal. Every Thursday, midnight-2am (America/Toronto). MP3s are served by ckut.ca.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="Music"/>
+<item>
+<title>Off The Hook — December 17, 2026</title>
+<link>https://ckut.ca/playlists/shows/32713</link>
+<guid isPermaLink="false">ckut:oh:archive:32650</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 -0500</pubDate>
+<description><![CDATA[<p><a href="https://ckut.ca/playlists/shows/32713">Playlist on ckut.ca</a></p><ol><li><strong>A Tribe Called Quest</strong> — Luck Of Lucien</li><li><strong>Sayzee</strong> — 5 MINUTES OF DOOM</li><li><strong>Roc Marciano</strong> — TAXIDERMY (Feat. Q-Tip)</li><li><strong>Demrick &amp; Scoop DeVille</strong> — Lifted (Feat. B-Real)</li><li><strong>Evidence</strong> — The Clearance</li><li><strong>NARCY</strong> — Die 4 The Culture (Prod. by Buddha Blaze)</li><li><strong>Raz Fresco</strong> — Dont U Kno (Prod. by BudaMunk)</li><li><strong>Westside Gunn</strong> — DON PISTOLA (Feat. Benny The Butcher &amp; Conway The Machine)</li><li><strong>Bruiser Wolf &amp; Conductor Williams</strong> — The Score (Feat. Marv One)</li><li><strong>TokyoSensei &amp; Shogo</strong> — Do You Remember</li><li><strong>Sha Hef</strong> — Motion Sensor (Prod. by Nicholas Craven)</li><li><strong>Flee Lord</strong> — Picture Lord</li><li><strong>Rome Streetz</strong> — Wastelandz</li><li><strong>Dead Prez</strong> — I Have A Dream</li><li><strong>Black Moon</strong> — Black Smif-n-Wessun (Feat. Smif-N-Wessun)</li><li><strong>DMX</strong> — Stop Being Greedy</li><li><strong>Clipse</strong> — Grindin'</li><li><strong>Freddie Gibbs &amp; Madlib</strong> — Thuggin'</li><li><strong>CZARFACE, MF DOOM</strong> — Break In the Action</li><li><strong>Ghostface Killah</strong> — The Champ</li><li><strong>Pro-V</strong> — LES 1's PIS LES 2's (Feat. SeinsSucrer)</li></ol>]]></description>
+<itunes:image href="https://myee111.github.io/ckut-feeds/artwork.jpg"/>
+<enclosure url="https://ckut.ca/listen.php?show=32713d&amp;archive=32650" length="117121152" type="audio/mpeg"/>
+<itunes:duration>7200</itunes:duration>
+</item>
 <item>
 <title>Off The Hook — December 10, 2026</title>
 <link>https://ckut.ca/playlists/shows/32607</link>
@@ -403,16 +413,6 @@
 <description><![CDATA[<p><a href="https://ckut.ca/playlists/shows/28706">Playlist on ckut.ca</a></p><ol><li><strong>Hieroglyphics</strong> — No Nuts <em>(3rd Eye Vision, 1998)</em></li><li><strong>Manast LL'</strong> — I Don't Owe You Shit (Prod. by 80Rock) <em>(2026)</em></li><li><strong>A Tribe Called Quest</strong> — Conrad Tokyo (Feat. Kendrick Lamar) <em>(We got it from Here... Thank You 4 Your Service)</em></li><li><strong>Freddie Gibbs &amp; The Alchemist</strong> — Empanadas</li><li><strong>Westside Gunn</strong> — $500 Ounces (Feat. Freddie Gibbs and Roc Marciano)</li><li><strong>Albert Dalton &amp; Buddha Blaze</strong> — Community 4 Sale <em>(2026)</em></li><li><strong>Prof</strong> — Bad Time Boy (feat. Zombie Juice &amp; Meechy Darko)</li><li><strong>Mike Shabb</strong> — TANK</li><li><strong>Chuck Strangers</strong> — Suydam St</li><li><strong>Narcy &amp; Jimmie D</strong> — U R The Greatest (Prod. by Buddha Blaze)</li><li><strong>Souls of Mischief</strong> — Tour Stories</li><li><strong>Hieroglyphics</strong> — A-Plus</li><li><strong>Souls of Mischief</strong> — Disseshowedo</li><li><strong>Souls of Mischief</strong> — 93 'til Infinity</li><li><strong>Del The Funky Homosapien</strong> — Mistadobalina</li><li><strong>Del The Funky Homosapien</strong> — Catch a Bad One</li><li><strong>Souls of Mischief</strong> — That's When Ya Lost</li><li><strong>Hieroglyphics</strong> — Phesto</li><li><strong>Hieroglyphics</strong> — Classic</li></ol>]]></description>
 <itunes:image href="https://myee111.github.io/ckut-feeds/artwork.jpg"/>
 <enclosure url="https://ckut.ca/listen.php?show=28706d&amp;archive=28659" length="117121152" type="audio/mpeg"/>
-<itunes:duration>7200</itunes:duration>
-</item>
-<item>
-<title>Off The Hook — March 12, 2026</title>
-<link>https://ckut.ca/playlists/shows/28602</link>
-<guid isPermaLink="false">ckut:oh:archive:28549</guid>
-<pubDate>Thu, 12 Mar 2026 00:00:00 -0400</pubDate>
-<description><![CDATA[<p><a href="https://ckut.ca/playlists/shows/28602">Playlist on ckut.ca</a></p><p><em>No tracklist published yet.</em></p>]]></description>
-<itunes:image href="https://myee111.github.io/ckut-feeds/artwork.jpg"/>
-<enclosure url="https://ckut.ca/listen.php?show=28602d&amp;archive=28549" length="117121152" type="audio/mpeg"/>
 <itunes:duration>7200</itunes:duration>
 </item>
 </channel>
