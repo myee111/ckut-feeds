@@ -1,158 +1,4 @@
 {
- "28706": [
-  {
-   "album": "3rd Eye Vision",
-   "artist": "Hieroglyphics",
-   "comments": "",
-   "label": "",
-   "track": "No Nuts",
-   "year": "1998"
-  },
-  {
-   "album": "",
-   "artist": "Manast LL'",
-   "comments": "",
-   "label": "",
-   "track": "I Don't Owe You Shit (Prod. by 80Rock)",
-   "year": "2026"
-  },
-  {
-   "album": "We got it from Here... Thank You 4 Your Service",
-   "artist": "A Tribe Called Quest",
-   "comments": "",
-   "label": "",
-   "track": "Conrad Tokyo (Feat. Kendrick Lamar)",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Freddie Gibbs & The Alchemist",
-   "comments": "",
-   "label": "",
-   "track": "Empanadas",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Westside Gunn",
-   "comments": "",
-   "label": "",
-   "track": "$500 Ounces (Feat. Freddie Gibbs and Roc Marciano)",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Albert Dalton & Buddha Blaze",
-   "comments": "",
-   "label": "",
-   "track": "Community 4 Sale",
-   "year": "2026"
-  },
-  {
-   "album": "",
-   "artist": "Prof",
-   "comments": "",
-   "label": "",
-   "track": "Bad Time Boy (feat. Zombie Juice & Meechy Darko)",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Mike Shabb",
-   "comments": "",
-   "label": "",
-   "track": "TANK",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Chuck Strangers",
-   "comments": "",
-   "label": "",
-   "track": "Suydam St",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Narcy & Jimmie D",
-   "comments": "",
-   "label": "",
-   "track": "U R The Greatest (Prod. by Buddha Blaze)",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Souls of Mischief",
-   "comments": "",
-   "label": "",
-   "track": "Tour Stories",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Hieroglyphics",
-   "comments": "",
-   "label": "",
-   "track": "A-Plus",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Souls of Mischief",
-   "comments": "",
-   "label": "",
-   "track": "Disseshowedo",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Souls of Mischief",
-   "comments": "",
-   "label": "",
-   "track": "93 'til Infinity",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Del The Funky Homosapien",
-   "comments": "",
-   "label": "",
-   "track": "Mistadobalina",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Del The Funky Homosapien",
-   "comments": "",
-   "label": "",
-   "track": "Catch a Bad One",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Souls of Mischief",
-   "comments": "",
-   "label": "",
-   "track": "That's When Ya Lost",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Hieroglyphics",
-   "comments": "",
-   "label": "",
-   "track": "Phesto",
-   "year": ""
-  },
-  {
-   "album": "",
-   "artist": "Hieroglyphics",
-   "comments": "",
-   "label": "",
-   "track": "Classic",
-   "year": ""
-  }
- ],
  "28809": [
   {
    "album": "North Face and Tech Fleece: The 7th Summit",
@@ -5119,6 +4965,144 @@
    "comments": "",
    "label": "",
    "track": "LES 1's PIS LES 2's (Feat. SeinsSucrer)",
+   "year": ""
+  }
+ ],
+ "32809": [
+  {
+   "album": "",
+   "artist": "Clarence Carter",
+   "comments": "",
+   "label": "",
+   "track": "Back Door Santa",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Run DMC",
+   "comments": "",
+   "label": "",
+   "track": "Christmas In Hollis",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Bruiser Wolf",
+   "comments": "",
+   "label": "",
+   "track": "The Black Santa Clause",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Capone-N-Noreaga",
+   "comments": "",
+   "label": "",
+   "track": "T.O.N.Y. (Top Of New York) (Feat. Tragedy Khadafi)",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Roc Marciano",
+   "comments": "",
+   "label": "",
+   "track": "FOOD CHAIN",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Ghostface Killah",
+   "comments": "",
+   "label": "",
+   "track": "Ghostface X-mas",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "NARCY",
+   "comments": "",
+   "label": "",
+   "track": "Die 4 Culture (Prod. by Buddha Blaze)",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Outkast",
+   "comments": "",
+   "label": "",
+   "track": "Player's Ball",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Babylon Dead",
+   "comments": "",
+   "label": "",
+   "track": "Bare Burial",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Intelligent Hoodlum",
+   "comments": "",
+   "label": "",
+   "track": "Grand Groove",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Mike Shabb",
+   "comments": "",
+   "label": "",
+   "track": "Montreal!",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "SeinsSucrer & Stack Moolah",
+   "comments": "",
+   "label": "",
+   "track": "PIÈCE MANQUANTE",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "O.C.",
+   "comments": "",
+   "label": "",
+   "track": "War Games (Feat. Organized Konfusion)",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Roc Marciano",
+   "comments": "",
+   "label": "",
+   "track": "EXTRA ORDINARY",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Jimmie D",
+   "comments": "",
+   "label": "",
+   "track": "The Goggles Do Nothing (Prod. Nicholas Craven)",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "A Tribe Called Quest",
+   "comments": "",
+   "label": "",
+   "track": "Black Spasmodic",
+   "year": ""
+  },
+  {
+   "album": "",
+   "artist": "Diamond D",
+   "comments": "",
+   "label": "",
+   "track": "Fuck What U Heard",
    "year": ""
   }
  ]
